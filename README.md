@@ -1,1 +1,33 @@
-IyBDaGF0R1BUIExhcmF2ZWwgSW50ZWdyYXRpb24KCkEgTGFyYXZlbCBhcHBsaWNhdGlvbiBpbnRlZ3JhdGVkIHdpdGggT3BlbkFJJ3MgQ2hhdEdQVCBBUEksIGVuYWJsaW5nIEFJLXBvd2VyZWQgY29udmVyc2F0aW9uYWwgZmVhdHVyZXMgd2l0aGluIGEgUEhQIGJhY2tlbmQuCgojIyBGZWF0dXJlcwotIENoYXRHUFQgQVBJIGludGVncmF0aW9uIHZpYSB0aGUgT3BlbkFJIFBIUCBjbGllbnQKLSBMYXJhdmVsIGZyYW1ld29yayBzdHJ1Y3R1cmUKLSBSZWFkeS10by11c2UgQUkgY29udmVyc2F0aW9uIGVuZHBvaW50cwoKIyMgUmVxdWlyZW1lbnRzCi0gUEhQIDguMSsKLSBDb21wb3NlcgotIE9wZW5BSSBBUEkga2V5CgojIyBJbnN0YWxsYXRpb24KYGBgYmFzaApjb21wb3NlciBpbnN0YWxsCmNwIC5lbnYuZXhhbXBsZSAuZW52CnBocCBhcnRpc2FuIGtleTpnZW5lcmF0ZQpgYGAKCkFkZCB5b3VyIE9wZW5BSSBBUEkga2V5IHRvIGAuZW52YDoKYGBgCk9QRU5BSV9BUElfS0VZPXNrLXlvdXIta2V5LWhlcmUKYGBgCgpUaGVuIHJ1bjoKYGBgYmFzaApwaHAgYXJ0aXNhbiBzZXJ2ZQpgYGAKCiMjIExpY2Vuc2UKTUlU
+# ChatGPT Laravel Integration
+
+A Laravel application integrated with OpenAI's ChatGPT API, enabling AI-powered conversational features within a PHP backend.
+
+## Features
+- ChatGPT API integration via the OpenAI PHP client
+- Laravel framework structure
+- Ready-to-use AI conversation endpoints
+
+## Requirements
+- PHP 8.1+
+- Composer
+- OpenAI API key
+
+## Installation
+```bash
+composer install
+cp .env.example .env
+php artisan key:generate
+```
+
+Add your OpenAI API key to `.env`:
+```
+OPENAI_API_KEY=sk-your-key-here
+```
+
+Then run:
+```bash
+php artisan serve
+```
+
+## License
+MIT
